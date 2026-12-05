@@ -23,21 +23,6 @@
   </tbody>
 </table>
 
-## Local Python tools
-
-| Tool | Input | Output |
-| --- | --- | --- |
-| **Python obfuscation** | `script.py` | `protected_script.py` next to the input file |
-| **Python to EXE** | `script.py` | `dist/script.exe` in the current working directory |
-
-### Python obfuscation
-
-This tool creates a Python wrapper around compiled bytecode. Run the generated file with the same Python major and minor version used to create it. [Python bytecode compatibility](https://docs.python.org/3/library/marshal.html)
-
-### Python to EXE
-
-This tool uses PyInstaller to bundle the script with the Python interpreter and detected dependencies in a single Windows executable. Install your input script's dependencies in the build environment before packaging it. [PyInstaller documentation](https://pyinstaller.org/en/stable/)
-
 <p align="center">
   <img src="./assets/orbite.gif" width="900" alt="">
 </p>
